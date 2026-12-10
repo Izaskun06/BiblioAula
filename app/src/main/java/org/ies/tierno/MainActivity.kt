@@ -1,4 +1,4 @@
-package com.izaskun.biblioaula
+package org.ies.tierno
 
 import android.os.Bundle
 import android.util.Patterns

@@ -3,12 +3,12 @@ plugins {
     id("org.jetbrains.kotlin.plugin.compose")
 }
 android {
-    namespace = "com.izaskun.biblioaula"
+    namespace = "org.ies.tierno"
     compileSdk {
         version = release(37)
     }
     defaultConfig {
-        applicationId = "com.izaskun.biblioaula"
+        applicationId = "org.ies.tierno"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
